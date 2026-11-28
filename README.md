@@ -10,16 +10,6 @@ A Bangla-first expense tracker for Bangladesh taka (BDT). Built from scratch as 
 - Search and filter the monthly list, then export those visible transactions as a UTF-8 CSV.
 - Try synthetic data via **নমুনা দেখুন**. Changes made in demo mode do not affect your own records.
 
-## Try it on Windows
-
-Extract the ZIP. For a quick preview, open `index.html` in an up-to-date browser. Some browsers restrict or handle storage differently for local files. For reliable local persistence, open a terminal in the extracted folder and run this command if Python is installed:
-
-```powershell
-py -m http.server 8000 --bind 127.0.0.1
-```
-
-Open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser. Press Ctrl+C in the terminal to stop the server. The deployed copy does not need Python.
-
 ## Publish with GitHub Pages
 
 1. Create a GitHub repository such as `spendwise-expense-tracker`. Use a public repo if your GitHub plan only supports Pages from public repos.
