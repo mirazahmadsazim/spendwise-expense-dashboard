@@ -2,6 +2,10 @@
 
 A Bangla-first expense tracker for Bangladesh taka (BDT). Built from scratch as a static portfolio project with HTML, CSS, and plain JavaScript. No account, backend, API key, build step, or package install.
 
+## Live demo
+
+https://mirazahmadsazim.github.io/spendwise-expense-dashboard/
+
 ## What it does
 
 - Add, edit, and delete expenses with a date and a spending category.
